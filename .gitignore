@@ -4,3 +4,4 @@ models/*.keras
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+!models/transfer_learning.keras

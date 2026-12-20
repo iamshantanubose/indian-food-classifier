@@ -1,0 +1,4 @@
+Model,Test accuracy (%),Top-5 accuracy (%),Macro F1,Trainable weights,Epochs run,Training time (min)
+Baseline CNN,9.0,32.7,0.066,120080,30,42.3
+Transfer learning,56.7,83.2,0.566,102480,16,11.5
+Fine-tuned,55.7,84.3,0.558,1765840,4,3.4
