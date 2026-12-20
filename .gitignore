@@ -5,3 +5,4 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 !models/transfer_learning.keras
+!models/efficientnetb3.keras

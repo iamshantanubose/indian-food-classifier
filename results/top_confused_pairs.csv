@@ -1,11 +1,11 @@
 real dish,predicted as,times
-shankarpali,gavvalu,4
-ledikeni,gulab_jamun,4
+chicken_tikka,chicken_tikka_masala,4
+aloo_methi,aloo_gobi,3
+jalebi,imarti,3
+ledikeni,gulab_jamun,3
 chicken_tikka_masala,butter_chicken,3
-basundi,rabri,3
-shrikhand,kadhi_pakoda,3
-daal_puri,bhatura,3
-aloo_methi,bhindi_masala,2
-navrattan_korma,sheer_korma,2
-chhena_kheeri,ras_malai,2
-dal_makhani,dal_tadka,2
+chhena_kheeri,misti_doi,3
+sandesh,mysore_pak,2
+ariselu,adhirasam,2
+butter_chicken,chicken_tikka_masala,2
+kadai_paneer,aloo_matar,2
