@@ -50,6 +50,7 @@ Times are on an Apple M3 laptop CPU, no GPU.
 | `models/transfer_learning.keras` | The MobileNetV2 model |
 | `models/classes.json` | The 80 dish names, in model order |
 | `docs/proposal.md` | Project proposal |
+| `slides/index.html` | Presentation (10 slides). Open in a browser; arrow keys to move, F for full screen |
 
 ## How to run
 ```bash
